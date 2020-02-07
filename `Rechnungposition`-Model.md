@@ -6,7 +6,7 @@ A `Rechnungposition` Model represents an invoice line item and has following str
 
 `Rechnungs-UID` is used to establish a 1:n relation between `Rechnung` and a Collection of `Rechnungposition`. A `Rechnungposition` can only be related to a single `Rechnung`
 
-This model as described by the [Client Requirements](https://github.com/Jan-Ka/bug-free-spork/issues/2) does not contain a count. There are some explanations why this might be the case:
+This model as described by the [Client Requirements](https://github.com/Jan-Ka/bug-free-spork/issues/2) does not contain a product count. There are some explanations why this might be the case:
 
 * A Collection of `Rechnungposition` contains a `Rechnungposition` for each Unit of Product
   * Unusual but possible if order is indicative of when an item was added
