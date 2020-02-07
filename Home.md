@@ -12,3 +12,6 @@ export const StatusCollection = new Collection<Status>();
 
 As the domain language is fully supported by UTF-8 no normalization or encoding will be used. This breaks some best practices in typescript such as preferring dot access for objects.
 
+
+`.editorconfig` and `tslint.json` are provided by the requested framework and as such will be kept unchanged.
+
