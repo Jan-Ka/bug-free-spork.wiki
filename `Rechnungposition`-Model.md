@@ -13,3 +13,5 @@ This model as described by the [Client Requirements](https://github.com/Jan-Ka/b
   * A net price is included for each `Rechnungposition` meaning that each Line might represent already aggregated lines and a count is not required
   * Product count might be indicated through `Produkt Name` (example: "Pauschale, 3 Stunden Arbeit")
 * A Collection of `Rechnungposition` can ever only contain a single Product of the same type
+
+The implementation does not require to be opinionated about this topic. As such the missing product count is noted but ignored.
