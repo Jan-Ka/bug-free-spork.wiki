@@ -1,0 +1,3 @@
+![Services defined for bug-free-spork](https://github.com/Jan-Ka/bug-free-spork/blob/master/wiki/images/bug-free-spork_services.png)
+
+Working of the [Client Requirement](https://github.com/Jan-Ka/bug-free-spork/issues/2) suggests that future target APIs will be structured as microservices. They are grouped together in a facade service (`BusinessLogicService`) that makes them available to all other consumers within the application.
