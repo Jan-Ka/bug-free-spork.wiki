@@ -1,4 +1,4 @@
-![bug-free-spork model overview](https://github.com/Jan-Ka/bug-free-spork/blob/master/wiki/images/bug-free-spork_entities.png)
+![bug-free-spork model overview](https://github.com/Jan-Ka/bug-free-spork/blob/wiki/wiki/images/bug-free-spork_entities.png)
 
 A `Rechnung` Model represents an invoice:
 Its properties are:
