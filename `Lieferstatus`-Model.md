@@ -14,4 +14,8 @@ It can be assumed that a Collection of `Lieferstatus` will only contain distinct
 
 It is not established what `Lieferstatus` might contain. It could be an internal enumeration (unknown, available, unavailable) or status text received from a cargo carrier (unknown, 'waiting for package', 'in transit') or a similar information by the wholesaler (unknown, 'available now', 'available in 30 days', 'out of stock').
 
+A `Lieferstatus` might also be unique per `Produkt Name` if a `Produkt Name` is unique per `Rechnung`. This seems likely if the missing product count is factored in and we assume that each `Rechnungsposition` represents already aggregated data (e.g. '3 man-hours; Facility Management' for '200.000').
+
+The implementation supports all variations of this by being not opinionated.
+
 There is no additional processing of 'Lieferstatus' planned, thus the content will be displayed verbatim.
