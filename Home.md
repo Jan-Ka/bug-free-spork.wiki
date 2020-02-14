@@ -2,7 +2,7 @@ Welcome to the bug-free-spork wiki!
 
 ## Implementation framework
 
-Per the [Client Requirement](https://github.com/Jan-Ka/bug-free-spork/issues/2) all models will be using the domains language and the defined names verbatim. As such each name will be treated as singular. A Collection will be indicated by postfixing a meaningful type.
+Per the [Client Requirement](https://github.com/Jan-Ka/bug-free-spork/issues/2) all models will be using the domain language (German) and the defined names verbatim. As such each name will be treated as singular. A Collection will be indicated by postfixing a meaningful type.
 Example:
 
 ```typescript
@@ -12,6 +12,7 @@ export const StatusCollection = new Collection<Status>();
 
 As the domain language is fully supported by UTF-8 no normalization or encoding will be used. This breaks some best practices in typescript such as preferring dot access for objects.
 
+The UI language is english.
 
 `.editorconfig` and `tslint.json` are provided by the requested framework and as such will be kept unchanged.
 
