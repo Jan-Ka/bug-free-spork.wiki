@@ -15,3 +15,5 @@ As the domain language is fully supported by UTF-8 no normalization or encoding 
 
 `.editorconfig` and `tslint.json` are provided by the requested framework and as such will be kept unchanged.
 
+## Demo Data
+A set of random generated demo data is included with bug-free-spork. Tools to prepare demo data from pregenerated JSON files are provided in https://github.com/Jan-Ka/bug-free-spork/tree/master/scripts .
