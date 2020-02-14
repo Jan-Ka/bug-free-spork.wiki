@@ -3,6 +3,7 @@ Welcome to the bug-free-spork wiki!
 ## Implementation framework
 
 Per the [Client Requirement](https://github.com/Jan-Ka/bug-free-spork/issues/2) all models will be using the domain language (German) and the defined names verbatim. As such each name will be treated as singular. A Collection will be indicated by postfixing a meaningful type.
+
 Example:
 
 ```typescript
