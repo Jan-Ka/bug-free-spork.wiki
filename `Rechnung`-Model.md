@@ -17,7 +17,7 @@ Other Properties might be available on the received Data but are not processed b
 
 ## Sorting
 
-Usually invoices are ordered by a very specific key, this can be either the _Creation Date_ (missing from this model), the _Invoicing Date_ or an _invoice number_. _Invoice numbers_ are special because they are part of a continuous number range.
+Usually invoices are ordered by a very specific key, this can be either the _Creation Date_ (missing from this model), the _Invoicing Date_ (`Datum`) or an _invoice number_ (`Rechnungsnummer`). _Invoice numbers_ are special because they are part of a continuous number range.
 
 Because the [Client Requirement](https://github.com/Jan-Ka/bug-free-spork/issues/2) does not propose a sorting key (or advice for how `Rechnung` objects are compared) we trust the only intrinsic metric we have access to: _array position_.
 
